@@ -14,6 +14,11 @@ Group:		System/Libraries
 Url:		https://www.musepack.net/
 Source0:	http://files.musepack.net/source/%{name}-%{version}.tar.bz2
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 Portable Musepack decoder library.
 
